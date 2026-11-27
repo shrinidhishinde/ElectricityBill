@@ -1,8 +1,8 @@
 # Electricity Bill Calculator
 
 CIE-2 Activity-6, Object-Oriented Programming  
-Name: [Her Name]  
-Roll No: [Roll No]  
+Name: Shrinidhi Shinde
+Roll No: IT2159  
 Class: S.Y. B.Tech
 
 ## About
